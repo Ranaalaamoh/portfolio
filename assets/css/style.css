@@ -7,7 +7,7 @@
     scroll-behavior: smooth;
 }
 header{
-    background-color: #9b4922;
+    background-color: #2596be;
     width: 100%;
     position: fixed;
     z-index: 999;
@@ -50,7 +50,7 @@ section{
     background-attachment: fixed;
 }
 .main h2{
-    color: #9b4922;
+    color: #c26a42;
      font-size: 2.2em;
      font-weight: bold;
      
@@ -58,7 +58,7 @@ section{
 
 }
 .main h2 span{
-    color: #9b4922;
+    color: #c26a42;
     display: inline-block;
     font-size: 1.4em;
     font-weight:600;
@@ -74,8 +74,8 @@ section{
 
 }
 .main-btn{
-    color: #764b36;
-    background-color: #d8a790;
+    color: #f3f0ed;
+    background-color: #4aaed2;
     font-size: 1.1em;
     font-weight: 600;
     display: inline-block;
@@ -86,7 +86,7 @@ section{
     transition: 0.2s;
 }
 .main-btn:hover{
-    background-color: #9b4922;
+    background-color: #d8a790;
     color: #f8f5f4;
     transform: scale(1.1em);
 }
@@ -205,7 +205,7 @@ section{
     color:rgb(78, 77, 15);
 }
 .footer {
-    background-color: #9b4922;
+    background-color: #2596be;
     color: #efe7dd;
     padding: 2em;
     display: flex;
